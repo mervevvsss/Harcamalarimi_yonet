@@ -1,0 +1,1 @@
+# Harcamalarimi_yonet
